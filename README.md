@@ -37,7 +37,7 @@ The goal of this dashboard is to identify key factors contributing to employee a
 
 ## 📸 Dashboard Preview
 
-![Dashboard](HR dashboard.png)
+![Dashboard](HR-dashboard.png)
 ---
 
 ## 🚀 Project Highlights
